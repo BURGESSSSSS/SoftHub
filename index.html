@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SoftHub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+<!-- 软件详情弹窗 -->
+<div class="modal" id="modal">
+
+    <div class="modal-content">
+
+        <button class="close-btn" id="closeModal">
+            ×
+        </button>
+
+        <img id="modalLogo" class="modal-logo">
+
+        <h2 id="modalTitle"></h2>
+
+        <p id="modalDesc"></p>
+
+        <div class="modal-tags" id="modalTags"></div>
+
+        <a id="modalLink"
+           class="download-btn"
+           target="_blank">
+
+            前往官网 →
+
+        </a>
+
+    </div>
+
+</div>
+<nav class="side-nav">
+
+    <a href="#home">
+        <span>首页</span>
+    </a>
+
+    <a href="#development">
+        <span>开发工具</span>
+    </a>
+
+    <a href="#design">
+        <span>设计工具</span>
+    </a>
+
+    <a href="#ai">
+        <span>AI工具</span>
+    </a>
+
+    <a href="#photo">
+        <span>摄影工具</span>
+    </a>
+	
+	<a href="#video">
+	    <span>视频剪辑</span>
+	</a>
+	
+	<a href="#tools">
+        <span>系统工具</span>
+    </a>
+
+    <a href="#about">
+        <span>关于</span>
+    </a>
+
+</nav>
+ <div class="background">
+
+        <div class="circle circle1"></div>
+
+        <div class="circle circle2"></div>
+
+        <div class="circle circle3"></div>
+
+    </div>
+<section class="hero" id="home">
+
+    <div class="glass">
+
+        <h1>SoftHub</h1>
+        
+        <p>软件，应该更容易被发现。</p>
+        
+        <small>
+            收录开发、设计、AI、摄影、系统工具等优质软件，
+            为学生和创作者打造简洁、高效的软件导航。
+        </small>
+
+    </div>
+
+    <button class="explore-btn" id="exploreBtn">
+        开始探索
+        <i class="fa-solid fa-arrow-right"></i>
+    </button>
+
+</section>
+<section class="software-section" id="development">
+
+    <div class="content">
+
+        <div class="section-header">
+
+            <h2>开发工具</h2>
+
+            <p>
+                优秀的程序员，不是记住更多代码，而是善于选择合适的工具。
+            </p>
+
+        </div>
+
+        <div class="section-line"></div>
+
+        <div class="card-container">
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/vscode.svg',
+	    
+	    title:'VS Code',
+	    
+	    desc:'微软推出的免费代码编辑器，拥有全球最大的插件生态。',
+	    
+	    tags:['免费','开源','Microsoft'],
+	    
+	    link:'https://code.visualstudio.com/'
+	    
+	    })">
+	
+	        <img src="img/vscode.svg" class="software-logo">
+	
+	        <h3>VS Code</h3>
+	
+	        <p>轻量、免费，拥有丰富插件生态的代码编辑器。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	           
+				<span class="tag">免费</span>
+	
+	            <span class="tag">开源</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/cursor.svg',
+	    
+	    title:'Cursor',
+	    
+	    desc:'内置 GPT 的 AI 编辑器，可以智能补全、解释和重构代码。',
+	    
+	    tags:['AI','免费'],
+	    
+	    link:'https://cursor.com/'
+	    
+	    })">
+	
+	        <img src="img/cursor.svg" class="software-logo">
+	
+	        <h3>Cursor</h3>
+	
+	        <p>内置 AI 辅助编程，大幅提升代码编写效率。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				<span class="tag">AI</span>
+	
+	            <span class="tag">免费</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/pycharm.png',
+	    
+	    title:'PyCharm',
+	    
+	    desc:'JetBrains 出品的 Python IDE，拥有完善的调试、补全与项目管理能力。',
+	    
+	    tags:['Python','JetBrains','社区版'],
+	    
+	    link:'https://www.jetbrains.com/pycharm/'
+	    
+	    })">
+	
+	        <img src="img/pycharm.png" class="software-logo">
+	
+	        <h3>PyCharm</h3>
+	
+	        <p>功能完善的 Python 开发环境，适合专业开发。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				
+				<span class="tag">社区版</span>
+	
+	            <span class="tag">JetBrains</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/github.svg',
+	    
+	    title:'GitHub Desktop',
+	    
+	    desc:'Git 图形化客户端，让版本控制和 GitHub 协作更加简单。',
+	    
+	    tags:['Git','版本控制','免费'],
+	    
+	    link:'https://desktop.github.com'
+	    
+	    })">
+	
+	        <img src="img/github.svg" class="software-logo">
+	
+	        <h3>GitHub Desktop</h3>
+	
+	        <p>图形化管理 Git 仓库，让版本控制更加简单。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+				<span class="tag">Git</span>
+	
+	            <span class="tag">免费</span>
+	
+	        </div>
+	
+	    </div>
+	
+	</div>
+
+</section>
+<section class="software-section" id="design">
+
+    <div class="content">
+
+        <div class="section-header">
+
+            <h2>设计工具</h2>
+
+            <p>
+                设计不是让作品更漂亮，而是让信息表达得更清晰。
+            </p>
+
+        </div>
+
+        <div class="section-line"></div>
+
+        <div class="card-container">
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/Photoshop.png',
+	    
+	    title:'Adobe Photoshop',
+	    
+	    desc:'全球最流行的图片处理软件，适用于修图、海报设计、摄影后期等专业创作。',
+	    
+	    tags:['Adobe','修图','专业'],
+	    
+	    link:'https://www.adobe.com/products/photoshop.html'
+	    
+	    })">
+	
+	        <img src="img/Photoshop.png" class="software-logo">
+	
+	        <h3>Photoshop</h3>
+	
+	        <p>行业标准级图片编辑软件，适合修图与创作。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	           
+				<span class="tag">修图</span>
+	
+	            <span class="tag">Adobe</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/illustrator.svg',
+	    
+	    title:'Adobe Illustrator',
+	    
+	    desc:'专业矢量绘图软件，广泛应用于 Logo、插画、字体和平面设计。',
+	    
+	    tags:['矢量','Adobe','设计'],
+	    
+	    link:'https://www.adobe.com/products/illustrator.html'
+	    
+	    })">
+	
+	        <img src="img/illustrator.svg" class="software-logo">
+	
+	        <h3>Illustrator</h3>
+	
+	        <p>专业矢量绘图软件，适用于 Logo 与插画设计。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				<span class="tag">矢量</span>
+	
+	            <span class="tag">Adobe</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/figma.png',
+	    
+	    title:'Figma',
+	    
+	    desc:'现代 UI/UX 设计平台，支持多人实时协作，是设计团队首选工具。',
+	    
+	    tags:['UI','协作','免费'],
+	    
+	    link:'https://www.figma.com'
+	    
+	    })">
+	        
+			<img src="img/figma.png" class="software-logo">
+	
+	        <h3>Figma</h3>
+	
+	        <p>在线协作设计工具，支持团队实时编辑。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				
+				<span class="tag">UI设计</span>
+	
+	            <span class="tag">写作</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/blender.png',
+	    
+	    title:'Blender',
+	    
+	    desc:'免费开源的三维建模软件，可用于动画、渲染、游戏开发与影视制作。',
+	    
+	    tags:['3D','开源','动画'],
+	    
+	    link:'https://www.blender.org'
+	    
+	    })">
+	
+	        <img src="img/blender.png" class="software-logo">
+	
+	        <h3>Blender</h3>
+	
+	        <p>免费开源的三维建模与动画制作软件。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+				<span class="tag">3D</span>
+	
+	            <span class="tag">开源</span>
+	
+	        </div>
+	
+	    </div>
+	
+	</div>
+
+</section>
+<section class="software-section" id="ai">
+
+    <div class="content">
+
+        <div class="section-header">
+
+            <h2>AI工具</h2>
+
+            <p>
+                AI 不会取代会思考的人，而会放大每一个人的创造力。
+            </p>
+
+        </div>
+
+        <div class="section-line"></div>
+
+        <div class="card-container">
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/chatgpt.png',
+	    
+	    title:'ChatGPT',
+	    
+	    desc:'OpenAI 推出的智能助手，可用于学习、写作、编程和日常办公。',
+	    
+	    tags:['AI','聊天','效率'],
+	    
+	    link:'https://chatgpt.com'
+	    
+	    })">
+	
+	        <img src="img/chatgpt.png" class="software-logo">
+	
+	        <h3>ChatGPT</h3>
+	
+	        <p>强大的通用 AI 助手，支持写作、学习与编程。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	           
+				<span class="tag">AI</span>
+	
+	            <span class="tag">聊天</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/gemini.png',
+	    
+	    title:'Gemini',
+	    
+	    desc:'Google 推出的多模态 AI，可理解文字、图片与代码，生态整合优秀。',
+	    
+	    tags:['Google','AI','多模态'],
+	    
+	    link:'https://gemini.google.com'
+	    
+	    })">
+	
+	        <img src="img/gemini.png" class="software-logo">
+	
+	        <h3>Gemini</h3>
+	
+	        <p>Google 推出的多模态 AI 助手，理解能力优秀。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				<span class="tag">Google</span>
+	
+	            <span class="tag">AI</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/claude.png',
+	    
+	    title:'Claude',
+	    
+	    desc:'Anthropic 推出的 AI 助手，擅长长文本分析、代码阅读与内容创作。',
+	    
+	    tags:['写作','AI','长文本'],
+	    
+	    link:'https://claude.ai'
+	    
+	    })">
+	
+	        <img src="img/claude.png" class="software-logo">
+	
+	        <h3>Claude</h3>
+	
+	        <p>擅长长文本分析与内容创作的 AI 助手。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				
+				<span class="tag">写作</span>
+	
+	            <span class="tag">AI</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/grok.png',
+	    
+	    title:'Grok',
+	    
+	    desc:'xAI 推出的智能助手，可结合实时互联网信息进行回答与分析。',
+	    
+	    tags:['实时','AI','xAI'],
+	    
+	    link:'https://grok.com'
+	    
+	    })">
+	
+	        <img src="img/grok.png" class="software-logo">
+	
+	        <h3>Grok</h3>
+	
+	        <p>xAI 推出的智能助手，可结合实时信息回答问题。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+				<span class="tag">实时</span>
+	
+	            <span class="tag">AI</span>
+	
+	        </div>
+	
+	    </div>
+	
+	</div>
+
+</section>
+<section class="software-section" id="photo">
+
+    <div class="content">
+
+        <div class="section-header">
+
+            <h2>摄影工具</h2>
+
+            <p>
+                照片记录的不只是画面，还有按下快门时的情绪。
+            </p>
+
+        </div>
+
+        <div class="section-line"></div>
+
+        <div class="card-container">
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/lightroom.png',
+	    
+	    title:'Lightroom Classic',
+	    
+	    desc:'Adobe 专业照片管理与调色软件，适合摄影后期与 RAW 处理。',
+	    
+	    tags:['调色','RAW','Adobe'],
+	    
+	    link:'https://www.adobe.com/products/photoshop-lightroom.html'
+	    
+	    })">
+	
+	        <img src="img/lightroom.png" class="software-logo">
+	
+	        <h3>Lightroom Classic</h3>
+	
+	        <p>专业照片管理与调色软件，摄影师首选之一。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	           
+				<span class="tag">调色</span>
+	
+	            <span class="tag">Adobe</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/capture.png',
+	    
+	    title:'Capture One',
+	    
+	    desc:'拥有优秀色彩管理能力的 RAW 编辑软件，深受商业摄影师喜爱。',
+	    
+	    tags:['RAW','专业','调色'],
+	    
+	    link:'https://www.captureone.com'
+	    
+	    })">
+	
+	        <img src="img/capture.png" class="software-logo">
+	
+	        <h3>Capture One</h3>
+	
+	        <p>拥有优秀色彩表现的专业 RAW 处理软件。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				<span class="tag">RAW</span>
+	
+	            <span class="tag">专业</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/faststone.png',
+	    
+	    title:'FastStone',
+	    
+	    desc:'轻巧免费的图片浏览工具，支持批量处理与简单编辑。',
+	    
+	    tags:['看图','免费','轻量'],
+	    
+	    link:'https://www.faststone.org'
+	    
+	    })">
+	
+	        <img src="img/faststone.png" class="software-logo">
+	
+	        <h3>FastStone</h3>
+	
+	        <p>轻巧快速的图片浏览与基础编辑工具。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				
+				<span class="tag">看图</span>
+	
+	            <span class="tag">免费</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/xnview.svg',
+	    
+	    title:'XnView MP',
+	    
+	    desc:'支持数百种图片格式，集浏览、管理、转换于一体。',
+	    
+	    tags:['管理','转换','免费'],
+	    
+	    link:'https://www.xnview.com'
+	    
+	    })">
+	
+	        <img src="img/xnview.svg" class="software-logo">
+	
+	        <h3>XnView MP</h3>
+	
+	        <p>支持数百种图片格式的高效图片管理工具。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+				<span class="tag">管理</span>
+	
+	            <span class="tag">免费</span>
+	
+	        </div>
+	
+	    </div>
+	
+	</div>
+
+</section>
+<section class="software-section" id="video">
+
+    <div class="content">
+
+        <div class="section-header">
+
+            <h2>视频工具</h2>
+
+            <p>
+                好的剪辑不是堆砌特效，而是讲好一个故事。
+            </p>
+
+        </div>
+
+        <div class="section-line"></div>
+
+        <div class="card-container">
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/davinci.png',
+	    
+	    title:'DaVinci Resolve',
+	    
+	    desc:'专业视频剪辑与电影调色软件，集剪辑、调色、音频于一体。',
+	    
+	    tags:['调色','专业','免费'],
+	    
+	    link:'https://www.blackmagicdesign.com/products/davinciresolve'
+	    
+	    })">
+	        <img src="img/davinci.png" class="software-logo">
+	
+	        <h3>DaVinci Resolve</h3>
+	
+	        <p>集剪辑、调色与特效于一体的视频制作软件。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	           
+				<span class="tag">调色</span>
+	
+	            <span class="tag">专业</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/剪映.png',
+	    
+	    title:'剪映专业版',
+	    
+	    desc:'简单易用的视频剪辑工具，适合短视频创作与自媒体。',
+	    
+	    tags:['剪辑','中文','免费'],
+	    
+	    link:'https://www.capcut.cn'
+	    
+	    })">
+	        <img src="img/剪映.png" class="software-logo">
+	
+	        <h3>剪映专业版</h3>
+	
+	        <p>简单易上手的视频剪辑工具，适合新手创作。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				<span class="tag">剪辑</span>
+	
+	            <span class="tag">免费</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/obs.png',
+	    
+	    title:'OBS Studio',
+	    
+	    desc:'免费开源的直播推流与录屏软件，被广泛应用于直播和教学。',
+	    
+	    tags:['直播','录屏','开源'],
+	    
+	    link:'https://obsproject.com'
+	    
+	    })">
+	        <img src="img/obs.png" class="software-logo">
+	
+	        <h3>OBS Studio</h3>
+	
+	        <p>免费的直播推流与屏幕录制软件。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				
+				<span class="tag">直播</span>
+	
+	            <span class="tag">开源</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/handbrake.png',
+	    
+	    title:'HandBrake',
+	    
+	    desc:'经典开源视频转码工具，支持多种编码格式与批量压缩。',
+	    
+	    tags:['转码','压缩','开源'],
+	    
+	    link:'https://handbrake.fr'
+	    
+	    })">
+	
+	        <img src="img/handbrake.png" class="software-logo">
+	
+	        <h3>HandBrake</h3>
+	
+	        <p>开源视频压缩工具，支持多种编码格式转换。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+				<span class="tag">转码</span>
+	
+	            <span class="tag">开源</span>
+	
+	        </div>
+	
+	    </div>
+	
+	</div>
+
+</section>
+<section class="software-section" id="tools">
+
+    <div class="content">
+
+        <div class="section-header">
+
+            <h2>系统工具</h2>
+
+            <p>
+                 真正高效的电脑，不是配置更高，而是保持整洁有序。
+            </p>
+
+        </div>
+
+        <div class="section-line"></div>
+
+        <div class="card-container">
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/Everything.png',
+	    
+	    title:'Everything',
+	    
+	    desc:'极速文件搜索工具，几乎可以瞬间定位电脑中的任意文件。',
+	    
+	    tags:['搜索','效率','免费'],
+	    
+	    link:'https://www.voidtools.com'
+	    
+	    })">
+	
+	        <img src="img/Everything.png" class="software-logo">
+	
+	        <h3>Everything</h3>
+	
+	        <p>极速文件搜索工具，几乎瞬间找到目标文件。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	           
+				<span class="tag">搜索</span>
+	
+	            <span class="tag">免费</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/powertoys.png',
+	    
+	    title:'PowerToys',
+	    
+	    desc:'微软官方效率工具集，提供窗口管理、快捷键等丰富功能。',
+	    
+	    tags:['微软','效率','Windows'],
+	    
+	    link:'https://learn.microsoft.com/windows/powertoys'
+	    
+	    })">
+	
+	        <img src="img/powertoys.png" class="software-logo">
+	
+	        <h3>PowerToys</h3>
+	
+	        <p>微软官方效率工具集，大幅提升 Windows 体验。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				<span class="tag">效率</span>
+	
+	            <span class="tag">微软</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/7zip.svg',
+	    
+	    title:'7-Zip',
+	    
+	    desc:'经典开源压缩软件，拥有极高压缩率，支持多种压缩格式。',
+	    
+	    tags:['压缩','开源','免费'],
+	    
+	    link:'https://www.7-zip.org'
+	    
+	    })">
+	
+	        <img src="img/7zip.svg" class="software-logo">
+	
+	        <h3>7-Zip</h3>
+	
+	        <p>经典开源压缩软件，支持多种压缩格式。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+	            
+				
+				<span class="tag">压缩</span>
+	
+	            <span class="tag">开源</span>
+	
+	        </div>
+	
+	    </div>
+	
+	    <div class="software-card"
+	    
+	    onclick="openModal({
+	    
+	    logo:'img/geek.png',
+	    
+	    title:'Geek Uninstaller',
+	    
+	    desc:'彻底卸载软件并清理残留文件，让系统保持整洁。',
+	    
+	    tags:['卸载','清理','免费'],
+	    
+	    link:'https://geekuninstaller.com'
+	    
+	    })">
+	
+	        <img src="img/geek.png" class="software-logo">
+	
+	        <h3>Geek Uninstaller</h3>
+	
+	        <p>彻底卸载软件并清理残留文件的实用工具。</p>
+	
+	        <div class="card-divider"></div>
+			
+			<div class="tag-group">
+	
+				<span class="tag">卸载</span>
+	
+	            <span class="tag">免费</span>
+	
+	        </div>
+	
+	    </div>
+	
+	</div>
+
+</section>
+<section class="about-section" id="about">
+
+    <div class="about-card">
+
+        <h2>关于 SoftHub</h2>
+
+        <p class="about-slogan">
+            软件，应该更容易被发现。
+        </p>
+
+        <div class="about-line"></div>
+
+        <p class="about-text">
+            SoftHub 是一个个人整理的软件导航网站，
+            收录开发、设计、AI、摄影、视频剪辑、
+            系统工具等优秀软件。
+
+            <br><br>
+
+            希望帮助每一位学习者、
+            创作者和开发者，
+            更快找到真正适合自己的工具。
+        </p>
+
+        <div class="about-data">
+
+            <div>
+                <h3>24+</h3>
+                <span>软件</span>
+            </div>
+
+            <div>
+                <h3>6</h3>
+                <span>分类</span>
+            </div>
+
+            <div>
+                <h3>80%</h3>
+                <span>免费软件</span>
+            </div>
+
+        </div>
+
+        <div class="about-footer">
+
+            © 2026 SoftHub<br>
+
+            Made with ❤️ by 粟宇
+
+        </div>
+
+    </div>
+
+</section>
+<script src="js/main.js"></script>
+</body>
+
+
+</html>
